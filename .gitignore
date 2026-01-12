@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# HF / datasets cache artifacts
+.cache/
+datasets_cache/
+**/*.arrow
+**/*.parquet
+
+# Model outputs
+models/
+*.bin
+*.safetensors
+*.pt
+
+# Logs
+*.log
