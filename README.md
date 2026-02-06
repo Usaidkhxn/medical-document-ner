@@ -1,4 +1,4 @@
-# DocuMedNER — Medical Document Entity Extraction (NER) with Long-Context Chunking
+# DocuMedNER: Medical Document Entity Extraction (NER) with Long-Context Chunking
 
 DocuMedNER fine-tunes a transformer model for medical named entity recognition (NER) and adds long-context chunking (stride overlap) to handle long, multi-section documents.
 
@@ -20,4 +20,5 @@ Healthcare and administrative documents are messy: entities are ambiguous, forma
 pip install -r requirements.txt
 
 ```
+
 
